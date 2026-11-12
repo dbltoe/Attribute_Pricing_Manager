@@ -101,7 +101,7 @@ page does. Read-only options are never charged.
 Upload `zc_plugins/AttributePricingManager/` so it lands at
 `<store root>/zc_plugins/AttributePricingManager/v1.1.0/`, then install it
 from Modules → Plugin Manager. It is on as soon as it is installed. Full
-documentation (readme.html) is inside the plugin and linked from the Plugin
+documentation (README.md) is inside the plugin and opened from the Plugin
 Manager panel.
 
 ### Support
@@ -109,4 +109,4 @@ Manager panel.
 Support thread: https://www.zen-cart.com/threads/207329?page=1#post-1347048
 Source and issues: https://github.com/dbltoe/Attribute_Pricing_Manager
 
-Author: My Zen Cart Host (dbltoe). GNU General Public License v2.0.
+Author: My Zen Cart Host (dbltoe). GNU General Public License v3.0.

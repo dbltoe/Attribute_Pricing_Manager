@@ -16,10 +16,10 @@ zc_plugins/AttributePricingManager/
 Upload it so it lands at:
 
 ```
-<your store root>/zc_plugins/AttributePricingManager/v1.1.1/
+<your store root>/zc_plugins/AttributePricingManager/v1.1.2/
 ```
 
-That directory should contain `manifest.php`, `readme.html`, `changelog.txt`,
+That directory should contain `manifest.php`, `README.md`, `changelog.txt`,
 and the `Installer/`, `admin/` and `catalog/` sub-directories.
 
 Nothing goes anywhere else. The plugin does not drop files into your `admin/`,
@@ -64,7 +64,7 @@ settings put that right.
 ## Upgrading
 
 Upload the new version's directory beside the old one, so that both the old
-directory and `zc_plugins/AttributePricingManager/v1.1.1/` are present. In
+directory and `zc_plugins/AttributePricingManager/v1.1.2/` are present. In
 Plugin Manager, select the plugin and click **Upgrade**.
 
 Your settings are kept. An upgrade refreshes each setting's label and help

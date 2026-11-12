@@ -10,7 +10,7 @@ Opening post for the Zen Cart forum support thread (Addon Order Total Modules). 
 **GitHub:** https://github.com/dbltoe/Attribute_Pricing_Manager
 **Zen Cart:** 1.5.8, 2.0, 2.1, 2.2, 2.3 and 3.0.0-dev, from one codebase
 **PHP:** 7.4 through 8.5
-**License:** GPL-2.0
+**License:** GPL-3.0
 
 **The problem it solves**
 
@@ -41,7 +41,7 @@ The figure is worked out the way the shopping cart works it out, so what the cus
 2. Admin -> Modules -> Plugin Manager -> Attribute Pricing Manager -> Install.
 3. Open a product. It is on as soon as it is installed.
 
-The full documentation (readme.html) is inside the plugin and linked from the Plugin Manager panel.
+The full documentation (README.md) is inside the plugin and opened from the ReadMe button in the Plugin Manager panel.
 
 **Templates**
 

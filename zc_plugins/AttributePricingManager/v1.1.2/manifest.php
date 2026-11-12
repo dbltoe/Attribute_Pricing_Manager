@@ -3,7 +3,7 @@
  * Attribute Pricing Manager -- plugin manifest.
  *
  * @package  AttributePricingManager
- * @license  https://www.gnu.org/licenses/old-licenses/gpl-2.0.html GNU Public License V2.0
+ * @license  https://www.gnu.org/licenses/gpl-3.0.html GNU General Public License v3.0
  */
 
 /**
@@ -15,10 +15,12 @@
  * where the action buttons live, so markup placed here appears exactly once,
  * right where the store owner is already looking, with no core file changed.
  *
- * The Read Me link is built from DIR_WS_CATALOG rather than hard-coded, so it
- * works whatever the store lives at and whatever the admin directory has been
- * renamed to. Zen Cart's shipped `zc_plugins/.htaccess` denies everything
- * then explicitly re-allows `.html`, so readme.html is reachable by design.
+ * ReadMe opens README.md through the plugin's own admin page
+ * (index.php?cmd=attribute_pricing_manager_readme): behind the admin login,
+ * superusers only, in its own window. It is shown only to superusers; the page
+ * enforces that too, because Zen Cart 1.5.8-2.1 keep the description they
+ * first saw. Forum Thread and GitHub go off-site, so they open in a new
+ * window with rel="noopener noreferrer" (zencart/zencart#8031).
  *
  * On v2.2 and later the description is refreshed from this file on every
  * Plugin Manager scan. On v1.5.8, v2.0 and v2.1 it is not: those releases
@@ -27,8 +29,14 @@
  * plugin. The one state-dependent part, the Settings button, is handled
  * below.
  */
-$apmPluginDir = 'zc_plugins/AttributePricingManager/v1.1.1/';
-$apmReadmeUrl = (defined('DIR_WS_CATALOG') ? DIR_WS_CATALOG : '/') . $apmPluginDir . 'readme.html';
+$apmReadmeUrl = 'index.php?cmd=attribute_pricing_manager_readme';
+// Zen Cart 3.0.0 reads every manifest on every admin page, early (template resolver),
+// before admin access is set up: zen_is_superuser() there is a fatal "Undefined constant
+// SUPERUSER_PROFILE" that takes down the whole admin. Ask only once that exists.
+$apmShowReadme = true;
+if (function_exists('zen_is_superuser') && defined('SUPERUSER_PROFILE')) {
+    $apmShowReadme = zen_is_superuser();
+}
 $apmGithubUrl = 'https://github.com/dbltoe/Attribute_Pricing_Manager';
 
 /**
@@ -83,14 +91,14 @@ $apmButton = static function ($url, $label, $newTab) use ($apmButtonStyle) {
 
 $apmLinks =
     '<div style="margin:10px 0 0;padding:0 0 0 ' . $apmButtonGap . '">'
-    . $apmButton($apmReadmeUrl, 'ReadMe', true)
+    . ($apmShowReadme ? $apmButton($apmReadmeUrl, 'ReadMe', true) : '')
     . ($apmSettingsUrl !== '' ? $apmButton($apmSettingsUrl, 'Settings', false) : '')
     . ($apmForumUrl !== '' ? $apmButton($apmForumUrl, 'Forum Thread', true) : '')
     . $apmButton($apmGithubUrl, 'GitHub', true)
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.1.1',
+    'pluginVersion' => 'v1.1.2',
     'pluginName' => 'Attribute Pricing Manager',
     'pluginDescription' =>
         'Replaces the static "Starting at:" price on product pages with a running '
