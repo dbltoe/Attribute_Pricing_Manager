@@ -1,6 +1,6 @@
 # Attribute Pricing Manager
 
-Version 1.1.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v3 · by My Zen Cart Host (dbltoe)
+Version 1.1.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
 
 The price that changes as your customer chooses, right in front of Add to Cart.
 
@@ -132,7 +132,7 @@ The four visible strings are in `catalog/includes/languages/english/extra_defini
 
 Upload the new version's directory beside the old one, so both the old directory and `zc_plugins/AttributePricingManager/v1.1.2/` are present, then in Plugin Manager select the plugin and click **Upgrade**. Your settings are kept: an upgrade refreshes the labels and help text of each setting but never its value. Delete the old version directory afterwards.
 
-**Version 1.1.2** moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront or in the settings.
+**Version 1.1.2** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront or in the settings.
 
 **Version 1.1.1** adds a Settings button to the plugin's Plugin Manager panel, shown once the plugin is installed, and puts the panel's buttons on one row: ReadMe, Settings, Forum Thread, GitHub. Nothing changes on the storefront or in the settings.
 
@@ -171,8 +171,8 @@ Source, issues and releases are on GitHub (https://github.com/dbltoe/Attribute_P
 
 ## Changelog
 
-See `CHANGELOG.md`. Version 1.1.2 moves the plugin to the GNU General Public License, version 3, and replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
+See `CHANGELOG.md`. Version 1.1.2 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
 
 ## License
 
-Attribute Pricing Manager is free software under the GNU General Public License, version 3 (https://www.gnu.org/licenses/gpl-3.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).
+Attribute Pricing Manager is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`. Copyright © 2026 My Zen Cart Host (dbltoe).

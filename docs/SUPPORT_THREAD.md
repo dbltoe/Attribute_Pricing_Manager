@@ -10,7 +10,7 @@ Opening post for the Zen Cart forum support thread (Addon Order Total Modules). 
 **GitHub:** https://github.com/dbltoe/Attribute_Pricing_Manager
 **Zen Cart:** 1.5.8, 2.0, 2.1, 2.2, 2.3 and 3.0.0-dev, from one codebase
 **PHP:** 7.4 through 8.5
-**License:** GPL-3.0
+**License:** GPL-2.0
 
 **The problem it solves**
 
