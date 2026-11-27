@@ -169,6 +169,13 @@ Change "Add to Cart container selector" to the element that holds your template'
 
 Source, issues and releases are on GitHub (https://github.com/dbltoe/Attribute_Pricing_Manager). Questions and problem reports go to the Zen Cart forum support thread (https://www.zen-cart.com/threads/207329?page=1#post-1347048), which is also linked from the plugin's Plugin Manager panel.
 
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
+
 ## Changelog
 
 See `CHANGELOG.md`. Version 1.1.2 replaces readme.html with this guide, opened from the ReadMe button in Plugin Manager.
