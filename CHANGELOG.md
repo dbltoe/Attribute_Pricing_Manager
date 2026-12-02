@@ -2,13 +2,14 @@
 
 ## v1.1.2
 
-Released 2026-11-11.
+Released 2026-12-02.
 
 - **readme.html is replaced by README.md.** The ReadMe button in Plugin
   Manager opens it inside the admin, for superusers only, in its own window
   (`index.php?cmd=attribute_pricing_manager_readme`); it is no longer a public
   file under `zc_plugins/`. The same README.md is at the root of the download.
 - Nothing changes on the storefront or in the settings.
+- The author is listed as myZenCartZone.com (dbltoe).
 
 Upgrading: put the v1.1.2 folder beside the old one and click **Upgrade** in
 Admin > Modules > Plugin Manager. Your settings are kept.
