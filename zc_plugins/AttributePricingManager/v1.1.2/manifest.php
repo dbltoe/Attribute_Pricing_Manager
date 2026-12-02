@@ -109,7 +109,7 @@ return [
         . $apmLinks,
     // Shown as the Author in Plugin Manager, and stored in
     // plugin_control.author / plugin_control_versions.author (varchar(64)).
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // ID from the Zen Cart Plugins Library -- the "Plugin ID" printed on the
     // plugin's Library page, not the release number in a download URL.
     // Plugin Manager sends it to the version server to check for updates.

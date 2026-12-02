@@ -1,6 +1,6 @@
 # Attribute Pricing Manager
 
-Version 1.1.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.1.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 The price that changes as your customer chooses, right in front of Add to Cart.
 
