@@ -486,6 +486,19 @@ function apm_attribute_prices($productsId, array $fields, array $base)
 }
 
 /**
+ * A currency symbol as the character itself. Zen Cart stores the Euro and
+ * Pound as HTML entities (&euro;, &pound;); the page's script writes the
+ * price as text, where an entity would show as typed.
+ *
+ * @param mixed $symbol
+ * @return string
+ */
+function apm_currency_symbol($symbol)
+{
+    return html_entity_decode((string)$symbol, ENT_QUOTES | ENT_HTML5, 'UTF-8');
+}
+
+/**
  * How the session's currency is written, so the browser can format a number
  * exactly as currencies->format() would.
  *
@@ -504,8 +517,8 @@ function apm_currency_format()
     }
 
     return [
-        'symbolLeft' => isset($info['symbol_left']) ? (string)$info['symbol_left'] : '$',
-        'symbolRight' => isset($info['symbol_right']) ? (string)$info['symbol_right'] : '',
+        'symbolLeft' => isset($info['symbol_left']) ? apm_currency_symbol($info['symbol_left']) : '$',
+        'symbolRight' => isset($info['symbol_right']) ? apm_currency_symbol($info['symbol_right']) : '',
         'decimalPoint' => isset($info['decimal_point']) ? (string)$info['decimal_point'] : '.',
         'thousandsPoint' => isset($info['thousands_point']) ? (string)$info['thousands_point'] : ',',
         'decimalPlaces' => isset($info['decimal_places']) ? (int)$info['decimal_places'] : 2,
