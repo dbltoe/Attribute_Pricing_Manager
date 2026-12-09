@@ -1,6 +1,15 @@
 Attribute Pricing Manager -- changelog
 =============================
 
+Unreleased
+----------
+
+- Fixed: the running total showed the currency symbol as code. Zen Cart
+  stores the Euro and Pound symbols as &euro; and &pound;, and the total
+  printed them exactly like that. The symbol now shows as the character,
+  on every Zen Cart version.
+- Nothing changes in the settings.
+
 v1.1.2
 ------
 Released 2026-12-02.
