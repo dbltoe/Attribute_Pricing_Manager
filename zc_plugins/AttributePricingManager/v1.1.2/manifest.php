@@ -118,7 +118,7 @@ return [
     // INSERT that creates the row (v2.2 and later refresh it on every Plugin
     // Manager scan). A bare integer, never quoted.
     'pluginId' => 2456, // assigned by the Library 2026-10-06; replaces 2258, which was also another plugin's id
-    'zcVersions' => ['v158', 'v200', 'v210', 'v220', 'v230', 'v300'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $apmGithubUrl,
     'pluginGroups' => [],
