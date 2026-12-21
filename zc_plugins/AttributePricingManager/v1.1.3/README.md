@@ -1,6 +1,6 @@
 # Attribute Pricing Manager
 
-Version 1.1.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.1.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 The price that changes as your customer chooses, right in front of Add to Cart.
 
@@ -35,7 +35,7 @@ The arithmetic follows `shoppingCart::calculate()` for a quantity of one: base p
 
 ## Installing
 
-1. Upload the `zc_plugins/AttributePricingManager/` directory from the package to your store, so that it lands at `<store root>/zc_plugins/AttributePricingManager/v1.1.2/`. Nothing goes anywhere else.
+1. Upload the `zc_plugins/AttributePricingManager/` directory from the package to your store, so that it lands at `<store root>/zc_plugins/AttributePricingManager/v1.1.3/`. Nothing goes anywhere else.
 2. In your admin, go to **Modules → Plugin Manager**, select **Attribute Pricing Manager** and click **Install**.
 3. Open a product. The running total is there, in front of the Add to Cart button, labelled "Total:" and multiplied by the quantity box; the stock "Starting at:" heading stays where it was. Both of those are settings.
 
@@ -130,7 +130,7 @@ The four visible strings are in `catalog/includes/languages/english/extra_defini
 
 ## Upgrading
 
-Upload the new version's directory beside the old one, so both the old directory and `zc_plugins/AttributePricingManager/v1.1.2/` are present, then in Plugin Manager select the plugin and click **Upgrade**. Your settings are kept: an upgrade refreshes the labels and help text of each setting but never its value. Delete the old version directory afterwards.
+Upload the new version's directory beside the old one, so both the old directory and `zc_plugins/AttributePricingManager/v1.1.3/` are present, then in Plugin Manager select the plugin and click **Upgrade**. Your settings are kept: an upgrade refreshes the labels and help text of each setting but never its value. Delete the old version directory afterwards.
 
 **Version 1.1.2** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront or in the settings.
 

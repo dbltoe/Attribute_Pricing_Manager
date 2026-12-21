@@ -98,7 +98,7 @@ $apmLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v1.1.2',
+    'pluginVersion' => 'v1.1.3',
     'pluginName' => 'Attribute Pricing Manager',
     'pluginDescription' =>
         'Replaces the static "Starting at:" price on product pages with a running '
@@ -118,7 +118,7 @@ return [
     // INSERT that creates the row (v2.2 and later refresh it on every Plugin
     // Manager scan). A bare integer, never quoted.
     'pluginId' => 2456, // assigned by the Library 2026-10-06; replaces 2258, which was also another plugin's id
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $apmGithubUrl,
     'pluginGroups' => [],

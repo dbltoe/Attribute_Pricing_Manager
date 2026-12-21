@@ -1,9 +1,15 @@
 # Changelog
 
-## Unreleased
+## v1.1.3
+
+Released 2026-12-20.
 
 - **Fixed: the running total showed the currency symbol as code.** Zen Cart stores the Euro and Pound symbols as `&euro;` and `&pound;`, and the total printed them exactly like that. The symbol now shows as the character, on every Zen Cart version.
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
 - Nothing changes in the settings.
+
+Upgrading: put the v1.1.3 folder beside the old one and click **Upgrade** in
+Admin > Modules > Plugin Manager. Your settings are kept.
 
 ## v1.1.2
 
